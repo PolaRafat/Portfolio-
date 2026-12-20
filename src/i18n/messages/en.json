@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "name": "Pola Rafat",
+    "title": "Pola Rafat — Software Developer",
+    "description": "Personal site of Pola Rafat, software developer."
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "menu": "Open menu",
+    "close": "Close menu"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "home": {
+    "eyebrow": "Software Developer",
+    "title": "Pola Rafat",
+    "intro": "The foundation of this site is in place. About, skills, experience, services and contact will follow in the next phase.",
+    "primaryCta": "Get in touch",
+    "secondaryCta": "About",
+    "indexLabel": "Sections",
+    "indexTitle": "Sections"
+  },
+  "sections": {
+    "about": {
+      "title": "About",
+      "description": "Background, focus and how I work.",
+      "emptyTitle": "Content coming soon",
+      "emptyBody": "This section is ready and will be filled with real content in the next phase."
+    },
+    "skills": {
+      "title": "Skills",
+      "description": "The tools and technologies I work with.",
+      "emptyTitle": "Content coming soon",
+      "emptyBody": "This section is ready and will be filled with real content in the next phase."
+    },
+    "experience": {
+      "title": "Experience",
+      "description": "Roles and work, once there is any to show.",
+      "emptyTitle": "Content coming soon",
+      "emptyBody": "This section is ready and will be filled with real content in the next phase."
+    },
+    "services": {
+      "title": "Services",
+      "description": "What I can help with.",
+      "emptyTitle": "Content coming soon",
+      "emptyBody": "This section is ready and will be filled with real content in the next phase."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "How to reach me.",
+      "emptyTitle": "Contact details coming soon",
+      "emptyBody": "Contact details will be published once they are confirmed."
+    }
+  },
+  "footer": {
+    "tagline": "Software Developer",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has moved.",
+    "cta": "Back to home"
+  }
+}
