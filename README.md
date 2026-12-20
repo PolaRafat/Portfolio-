@@ -1,8 +1,8 @@
 # Pola Rafat — Portfolio
 
-Personal portfolio site for **Pola Rafat**, Software Developer. Premium, minimal, dark, bilingual (English / Arabic) with full RTL support.
+Personal portfolio site for **Pola Rafat**, Front-End Developer. Premium, minimal, dark, bilingual (English / Arabic) with full RTL support.
 
-This repository contains **Phase 1: foundation, home page and content**. The home page follows the layout rhythm of the *Minimal Portfolio for Web Developers* template Pola picked (floating pill navigation, grid-backed hero, bento section grid, tech-stack marquee, closing contact block), rebuilt in his palette. Projects are deliberately absent until he decides where they belong.
+This repository contains **Phase 1: foundation, home page and content**. The home page follows the layout rhythm of the *Minimal Portfolio for Web Developers* template Pola picked (floating pill navigation, grid-backed hero, bento section grid, tech-stack marquee, projects grid, closing contact block), rebuilt in his palette.
 
 ## Stack
 
@@ -114,8 +114,9 @@ All copy is taken from Pola's CV (final version, 2026-12-20) and lives in `src/i
 - **Certifications** — Digital Egypt Pioneers Initiative (DEPI), completed.
 - **Contact** — phone, email, LinkedIn and GitHub, plus Assiut, Egypt.
 - **Languages** — Arabic (native), English.
+- **Projects** — Care Pharmacy and NexaStore, the two projects on the CV that have both a live deployment and a public repository. Each card carries a screenshot of the running site, a short description of what it does, its stack, and links to the live site and the code.
 
-Nothing on the site goes beyond the CV. There are no projects, testimonials, statistics or metrics. **Experience** and **Services** have no CV content, so they ship as honest empty states.
+Nothing on the site goes beyond the CV. There are no testimonials, statistics or metrics. **Experience** and **Services** have no CV content, so they ship as honest empty states. The CV's other two projects (NDoctor, Product Review Sentiment Analysis) are left out because neither has a live link.
 
 ## Reference and motion
 
@@ -130,6 +131,7 @@ Motion, all of it skipped when the visitor prefers reduced motion:
 | Bento cards | lift of 4px on hover with border and background change |
 | Links, buttons, contact rows | arrow nudges up and outwards on hover, mirrored in RTL |
 | Tech stack | two marquees looping in 34s, paused on hover or keyboard focus, faded at both edges |
+| Project cards | screenshot scales to 1.02 on hover, card border brightens |
 | Hero and contact backdrop | spotlight drifts slowly (22s) behind the grid |
 | Mobile menu | fade and slide on open, closes on navigation or Escape |
 
@@ -144,6 +146,6 @@ Motion, all of it skipped when the visitor prefers reduced motion:
 
 ## Not included yet
 
-- A projects section — held until Pola decides whether projects ship in this phase.
+- A separate `/projects` page — the projects grid lives on the home page only.
 - Experience and services content — the CV has none, so both pages show an honest empty state.
 - Deployment configuration and a public URL.

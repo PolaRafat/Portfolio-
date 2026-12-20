@@ -1,8 +1,8 @@
 {
   "meta": {
     "name": "Pola Rafat",
-    "title": "Pola Rafat — Software Developer",
-    "description": "Pola Rafat, software developer: React, Next.js and TypeScript. Profile, skills, education and contact."
+    "title": "Pola Rafat — Front-End Developer",
+    "description": "Pola Rafat, front-end developer: React, Next.js and TypeScript. Projects, profile, skills, education and contact."
   },
   "common": {
     "skipToContent": "Skip to content",
@@ -20,7 +20,7 @@
     "contact": "Contact"
   },
   "home": {
-    "eyebrow": "Software Developer",
+    "eyebrow": "Front-End Developer",
     "titleLead": "Pola",
     "titleAccent": "Rafat",
     "intro": "Building production-style web applications with React, Next.js and TypeScript.",
@@ -54,11 +54,39 @@
       "title": "Contact",
       "line": "Phone, email, LinkedIn and GitHub are on the contact page.",
       "cta": "Open contact page"
+    },
+    "projects": {
+      "label": "Selected work",
+      "title": "Projects",
+      "description": "Two products I built and shipped, both running live.",
+      "live": "Live site",
+      "code": "Code",
+      "newTab": "opens in a new tab",
+      "items": [
+        {
+          "name": "Care Pharmacy",
+          "description": "Arabic-first pharmacy storefront with a cart, cash-on-delivery checkout, order tracking and WhatsApp ordering, backed by a full back office: batch and expiry tracking, point of sale, purchases, returns and role-based staff accounts.",
+          "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL"],
+          "image": "/projects/care-pharmacy.png",
+          "imageAlt": "Care Pharmacy home page: hero with search, category menu and a product card",
+          "liveUrl": "https://pharmacy-next-ashy.vercel.app/",
+          "codeUrl": "https://github.com/PolaRafat/Pharmacy-Management-system"
+        },
+        {
+          "name": "NexaStore",
+          "description": "Multi-role e-commerce marketplace for electronics, with customer, seller and admin accounts, JWT sign-in with refresh tokens, search and filters, wishlist, reviews, checkout and order tracking.",
+          "stack": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "Tailwind CSS"],
+          "image": "/projects/nexastore.png",
+          "imageAlt": "NexaStore home page: header, service strip and category grid with product cards",
+          "liveUrl": "https://nexastore-drab.vercel.app/",
+          "codeUrl": "https://github.com/PolaRafat/nexastore"
+        }
+      ]
     }
   },
   "about": {
     "profile": [
-      "Software developer building production-style web applications with React, Next.js and TypeScript.",
+      "Front-end developer building production-style web applications with React, Next.js and TypeScript.",
       "Shipped two live, database-backed products: an Arabic-first pharmacy platform with a full back office, and a multi-role e-commerce marketplace.",
       "Works across the stack on responsive Arabic and English interfaces, role-based authentication, order and inventory flows, and the PostgreSQL data behind them."
     ],
