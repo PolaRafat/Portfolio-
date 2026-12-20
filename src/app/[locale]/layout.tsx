@@ -45,6 +45,9 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
     },
     description: dict.meta.description,
     applicationName: dict.meta.name,
+    icons: {
+      icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
+    },
     openGraph: {
       title: dict.meta.title,
       description: dict.meta.description,
