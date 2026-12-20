@@ -24,7 +24,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const prefersReducedMotion = useReducedMotion();
 
   return (
-    <section className="relative flex min-h-[100dvh] items-center overflow-hidden pb-24 pt-32">
+    <section className="relative flex min-h-[calc(100dvh-9rem)] items-center overflow-hidden pb-20 pt-32">
       <GridBackdrop />
 
       <Container className="relative">
@@ -57,6 +57,10 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           </motion.div>
         </motion.div>
       </Container>
+
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-5 flex justify-center">
+        <span className="scroll-cue h-10 w-px bg-gradient-to-b from-transparent via-border-strong to-transparent" />
+      </div>
     </section>
   );
 }
