@@ -66,7 +66,13 @@
         {
           "name": "Care Pharmacy",
           "description": "متجر صيدلية عربي أولًا، مع سلة ودفع عند الاستلام وتتبّع للطلبات وطلب عبر واتساب، ولوحة تحكم كاملة تشمل تتبّع التشغيلات وتواريخ الانتهاء، ونقطة بيع، ومشتريات، ومرتجعات، وحسابات موظفين بأدوار.",
-          "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL"],
+          "stack": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Tailwind CSS",
+            "PostgreSQL"
+          ],
           "image": "/projects/care-pharmacy.png",
           "imageAlt": "الصفحة الرئيسية لمتجر Care Pharmacy: الواجهة الرئيسية مع البحث وقائمة الأقسام وبطاقة منتج",
           "liveUrl": "https://pharmacy-next-ashy.vercel.app/",
@@ -75,7 +81,15 @@
         {
           "name": "NexaStore",
           "description": "سوق تجارة إلكترونية متعدد الأدوار للإلكترونيات، بحسابات عميل وبائع ومدير، وتسجيل دخول بـ JWT مع تجديد الرموز، وبحث وفلاتر، وقائمة أمنيات، وتقييمات، وإتمام الطلب وتتبّعه.",
-          "stack": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "Tailwind CSS"],
+          "stack": [
+            "React",
+            "TypeScript",
+            "Node.js",
+            "Express",
+            "PostgreSQL",
+            "Prisma",
+            "Tailwind CSS"
+          ],
           "image": "/projects/nexastore.png",
           "imageAlt": "الصفحة الرئيسية لمتجر NexaStore: الشريط العلوي وشريط الخدمات وشبكة الأقسام وبطاقات المنتجات",
           "liveUrl": "https://nexastore-drab.vercel.app/",
@@ -90,6 +104,7 @@
       "أطلقت منتجين يعملان فعليًا ويعتمدان على قواعد بيانات: منصة صيدليات عربية أولًا مع لوحة تحكم كاملة، وسوق تجارة إلكترونية متعدد الأدوار.",
       "أعمل عبر طبقات المشروع على واجهات عربية وإنجليزية متجاوبة، ومصادقة قائمة على الأدوار، ومسارات الطلبات والمخزون، وقواعد بيانات PostgreSQL التي تقف خلفها."
     ],
+    "portraitAlt": "صورة شخصية لبولا رأفت",
     "detailsLabel": "التفاصيل",
     "educationLabel": "التعليم",
     "education": {

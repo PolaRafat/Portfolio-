@@ -66,7 +66,13 @@
         {
           "name": "Care Pharmacy",
           "description": "Arabic-first pharmacy storefront with a cart, cash-on-delivery checkout, order tracking and WhatsApp ordering, backed by a full back office: batch and expiry tracking, point of sale, purchases, returns and role-based staff accounts.",
-          "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL"],
+          "stack": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Tailwind CSS",
+            "PostgreSQL"
+          ],
           "image": "/projects/care-pharmacy.png",
           "imageAlt": "Care Pharmacy home page: hero with search, category menu and a product card",
           "liveUrl": "https://pharmacy-next-ashy.vercel.app/",
@@ -75,7 +81,15 @@
         {
           "name": "NexaStore",
           "description": "Multi-role e-commerce marketplace for electronics, with customer, seller and admin accounts, JWT sign-in with refresh tokens, search and filters, wishlist, reviews, checkout and order tracking.",
-          "stack": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "Tailwind CSS"],
+          "stack": [
+            "React",
+            "TypeScript",
+            "Node.js",
+            "Express",
+            "PostgreSQL",
+            "Prisma",
+            "Tailwind CSS"
+          ],
           "image": "/projects/nexastore.png",
           "imageAlt": "NexaStore home page: header, service strip and category grid with product cards",
           "liveUrl": "https://nexastore-drab.vercel.app/",
@@ -90,6 +104,7 @@
       "Shipped two live, database-backed products: an Arabic-first pharmacy platform with a full back office, and a multi-role e-commerce marketplace.",
       "Works across the stack on responsive Arabic and English interfaces, role-based authentication, order and inventory flows, and the PostgreSQL data behind them."
     ],
+    "portraitAlt": "Pola Rafat, photographed outdoors",
     "detailsLabel": "Details",
     "educationLabel": "Education",
     "education": {
