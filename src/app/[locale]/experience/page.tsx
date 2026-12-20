@@ -15,5 +15,15 @@ export default async function ExperiencePage({ params }: LocaleParams) {
 
   const dict = getDictionary(locale);
 
-  return <SectionPlaceholder eyebrow={dict.nav.experience} content={dict.sections.experience} />;
+  return (
+    <SectionPlaceholder
+      eyebrow={dict.nav.experience}
+      content={{
+        title: dict.sections.experience.title,
+        description: dict.sections.experience.description,
+        emptyTitle: dict.experience.emptyTitle,
+        emptyBody: dict.experience.emptyBody,
+      }}
+    />
+  );
 }

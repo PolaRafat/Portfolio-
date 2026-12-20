@@ -15,9 +15,6 @@ export const navItems: readonly NavItem[] = [
   { key: 'contact', path: '/contact' },
 ];
 
-/** The sections listed in the home page index (everything except home itself). */
-export const sectionItems: readonly NavItem[] = navItems.filter((item) => item.key !== 'home');
-
 export function localeHref(locale: string, path: string): string {
   return `/${locale}${path}`;
 }

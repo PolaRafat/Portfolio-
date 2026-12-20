@@ -6,7 +6,6 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { LocaleSwitcher } from '@/components/i18n/LocaleSwitcher';
-import { Container } from '@/components/ui/Container';
 import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/get-dictionary';
 import { cx } from '@/lib/cx';
@@ -17,6 +16,11 @@ type SiteHeaderProps = {
   dict: Dictionary;
 };
 
+/**
+ * Floating pill navigation, fixed above the page so the hero grid runs
+ * underneath it. Collapses to a wordmark, the language switcher and a menu
+ * button below the medium breakpoint.
+ */
 export function SiteHeader({ locale, dict }: SiteHeaderProps) {
   const pathname = usePathname() ?? localeHref(locale, '');
   const prefersReducedMotion = useReducedMotion();
@@ -37,20 +41,20 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [isMenuOpen]);
 
-  const desktopLinks = navItems.filter((item) => item.key !== 'home');
+  const links = navItems.filter((item) => item.key !== 'home');
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background">
-      <Container className="flex h-16 items-center justify-between gap-4">
+    <header className="fixed inset-x-0 top-3 z-50 px-3 sm:top-5 sm:px-6">
+      <div className="mx-auto flex h-14 w-full max-w-3xl items-center justify-between gap-3 rounded-full border border-border bg-surface/95 pe-2 ps-5 backdrop-blur-sm">
         <Link
           href={localeHref(locale, '')}
-          className="rounded-sm text-small font-semibold text-foreground transition-colors hover:text-accent"
+          className="rounded-full text-small font-semibold text-foreground transition-colors hover:text-accent"
         >
           {dict.meta.name}
         </Link>
 
-        <nav aria-label={dict.nav.label} className="hidden items-center gap-1 md:flex">
-          {desktopLinks.map((item) => {
+        <nav aria-label={dict.nav.label} className="hidden items-center gap-0.5 md:flex">
+          {links.map((item) => {
             const active = isActivePath(pathname, locale, item.path);
 
             return (
@@ -59,8 +63,8 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
                 href={localeHref(locale, item.path)}
                 aria-current={active ? 'page' : undefined}
                 className={cx(
-                  'rounded-sm px-3 py-2 text-small transition-colors duration-200',
-                  active ? 'text-foreground' : 'text-muted hover:text-foreground',
+                  'rounded-full px-3 py-1.5 text-small transition-colors duration-200',
+                  active ? 'bg-surface-raised text-foreground' : 'text-muted hover:text-foreground',
                 )}
               >
                 {dict.nav[item.key]}
@@ -69,7 +73,7 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
           })}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5">
           <LocaleSwitcher locale={locale} dict={dict} />
           <button
             type="button"
@@ -77,53 +81,46 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
             aria-expanded={isMenuOpen}
             aria-controls="mobile-navigation"
             aria-label={isMenuOpen ? dict.common.close : dict.common.menu}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-sm border border-border text-foreground transition-colors hover:border-border-strong md:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:border-border-strong md:hidden"
           >
-            {isMenuOpen ? <X size={18} aria-hidden /> : <Menu size={18} aria-hidden />}
+            {isMenuOpen ? <X size={17} aria-hidden /> : <Menu size={17} aria-hidden />}
           </button>
         </div>
-      </Container>
+      </div>
 
       <AnimatePresence initial={false}>
         {isMenuOpen ? (
           <motion.div
             id="mobile-navigation"
-            initial={prefersReducedMotion ? false : { opacity: 0, y: -6 }}
+            initial={prefersReducedMotion ? false : { opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: -6 }}
-            transition={{ duration: 0.18, ease: 'easeOut' }}
-            className="border-t border-border bg-background md:hidden"
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2, ease: 'easeOut' }}
+            className="mx-auto mt-2 w-full max-w-3xl overflow-hidden rounded-lg border border-border bg-surface shadow-2xl shadow-background/60 md:hidden"
           >
-            <Container className="py-3">
-              <nav aria-label={dict.nav.label}>
-                <ul className="flex flex-col">
-                  {navItems.map((item) => {
-                    const active = isActivePath(pathname, locale, item.path);
+            <nav aria-label={dict.nav.label} className="p-2">
+              <ul>
+                {navItems.map((item) => {
+                  const active = isActivePath(pathname, locale, item.path);
 
-                    return (
-                      <li key={item.key} className="border-b border-border/70 last:border-b-0">
-                        <Link
-                          href={localeHref(locale, item.path)}
-                          aria-current={active ? 'page' : undefined}
-                          onClick={() => setIsMenuOpen(false)}
-                          className={cx(
-                            'block py-3 text-body transition-colors',
-                            active ? 'text-foreground' : 'text-muted hover:text-foreground',
-                          )}
-                        >
-                          {dict.nav[item.key]}
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </nav>
-
-              <div className="flex items-center justify-between pt-4">
-                <span className="text-eyebrow uppercase text-muted">{dict.common.language}</span>
-                <LocaleSwitcher locale={locale} dict={dict} />
-              </div>
-            </Container>
+                  return (
+                    <li key={item.key}>
+                      <Link
+                        href={localeHref(locale, item.path)}
+                        aria-current={active ? 'page' : undefined}
+                        onClick={() => setIsMenuOpen(false)}
+                        className={cx(
+                          'block rounded-sm px-3 py-3 text-body transition-colors',
+                          active ? 'bg-surface-raised text-foreground' : 'text-muted hover:text-foreground',
+                        )}
+                      >
+                        {dict.nav[item.key]}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </nav>
           </motion.div>
         ) : null}
       </AnimatePresence>

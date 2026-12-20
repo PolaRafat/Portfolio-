@@ -18,7 +18,7 @@
     --border-strong: 44 52 68; /* #2C3444 */
 
     /* Typography tracking, zeroed out for Arabic script */
-    --tracking-display: -0.03em;
+    --tracking-display: -0.035em;
     --tracking-heading: -0.02em;
     --tracking-body: 0em;
     --tracking-eyebrow: 0.14em;
@@ -40,9 +40,6 @@
 
   body {
     @apply bg-background font-sans text-body text-foreground antialiased;
-    background-image: radial-gradient(70rem 36rem at 50% -18%, rgb(var(--accent) / 0.05), transparent 62%);
-    background-repeat: no-repeat;
-    background-attachment: fixed;
     min-height: 100dvh;
   }
 
@@ -70,5 +67,79 @@
 
   .skip-link:focus-visible {
     @apply not-sr-only fixed start-4 top-4 z-50 rounded-sm bg-accent px-3 py-2 text-small font-medium text-accent-foreground;
+  }
+
+  /* Faint technical grid, faded out towards the edges. */
+  .backdrop-grid {
+    background-image:
+      linear-gradient(to right, rgb(var(--border) / 0.5) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(var(--border) / 0.5) 1px, transparent 1px);
+    background-size: 88px 88px;
+    -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 38%, #000 35%, transparent 100%);
+    mask-image: radial-gradient(ellipse 75% 65% at 50% 38%, #000 35%, transparent 100%);
+  }
+
+  .spotlight {
+    background: radial-gradient(closest-side, rgb(var(--accent) / 0.16), transparent 78%);
+    animation: spotlight-drift 22s ease-in-out infinite alternate;
+  }
+
+  .marquee {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  }
+
+  .marquee-track {
+    animation: marquee-scroll 34s linear infinite;
+  }
+
+  .marquee:hover .marquee-track,
+  .marquee:focus-within .marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes spotlight-drift {
+  from {
+    transform: translate3d(-4%, -2%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(4%, 3%, 0) scale(1.08);
+  }
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spotlight,
+  .marquee {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  .marquee {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  }
+
+  .marquee-track {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .marquee-copy {
+    display: none;
   }
 }

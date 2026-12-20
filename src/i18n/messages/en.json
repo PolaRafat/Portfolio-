@@ -2,7 +2,7 @@
   "meta": {
     "name": "Pola Rafat",
     "title": "Pola Rafat — Software Developer",
-    "description": "Personal site of Pola Rafat, software developer."
+    "description": "Pola Rafat, software developer: React, Next.js and TypeScript. Profile, skills, education and contact."
   },
   "common": {
     "skipToContent": "Skip to content",
@@ -21,48 +21,155 @@
   },
   "home": {
     "eyebrow": "Software Developer",
-    "title": "Pola Rafat",
-    "intro": "The foundation of this site is in place. About, skills, experience, services and contact will follow in the next phase.",
+    "titleLead": "Pola",
+    "titleAccent": "Rafat",
+    "intro": "Building production-style web applications with React, Next.js and TypeScript.",
     "primaryCta": "Get in touch",
     "secondaryCta": "About",
-    "indexLabel": "Sections",
-    "indexTitle": "Sections"
+    "bento": {
+      "label": "Sections",
+      "open": "Open"
+    },
+    "stack": {
+      "label": "Stack",
+      "title": "My tech stack",
+      "description": "The tools and technologies I work with.",
+      "note": "As listed on my CV.",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML/CSS",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Prisma",
+        "Git",
+        "GitHub"
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "line": "Phone, email, LinkedIn and GitHub are on the contact page.",
+      "cta": "Open contact page"
+    }
+  },
+  "about": {
+    "profile": [
+      "Software developer building production-style web applications with React, Next.js and TypeScript.",
+      "Shipped two live, database-backed products: an Arabic-first pharmacy platform with a full back office, and a multi-role e-commerce marketplace.",
+      "Works across the stack on responsive Arabic and English interfaces, role-based authentication, order and inventory flows, and the PostgreSQL data behind them."
+    ],
+    "detailsLabel": "Details",
+    "educationLabel": "Education",
+    "education": {
+      "degree": "Bachelor's Degree, Software Engineering",
+      "year": "Graduated 2026",
+      "school": "Faculty of Computers and Artificial Intelligence, Assiut National University",
+      "gpa": "GPA: 3.04"
+    },
+    "certificationsLabel": "Certifications & training",
+    "certifications": [
+      "Digital Egypt Pioneers Initiative (DEPI) — Completed"
+    ],
+    "languagesLabel": "Languages",
+    "languages": [
+      "Arabic — Native",
+      "English"
+    ]
+  },
+  "skills": {
+    "groups": [
+      {
+        "title": "Front-End",
+        "items": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "JavaScript",
+          "HTML/CSS",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "title": "Back-End & Data",
+        "items": [
+          "Node.js",
+          "Express",
+          "PostgreSQL",
+          "Prisma"
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          "Git",
+          "GitHub"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "channels": [
+      {
+        "label": "Phone",
+        "value": "01013495373",
+        "href": "tel:+201013495373"
+      },
+      {
+        "label": "Email",
+        "value": "bolarafat497@gmail.com",
+        "href": "mailto:bolarafat497@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "linkedin.com/in/pola-rafat-585076239",
+        "href": "https://www.linkedin.com/in/pola-rafat-585076239"
+      },
+      {
+        "label": "GitHub",
+        "value": "github.com/PolaRafat",
+        "href": "https://github.com/PolaRafat"
+      }
+    ],
+    "locationLabel": "Location",
+    "location": "Assiut, Egypt"
+  },
+  "experience": {
+    "emptyTitle": "No roles listed yet",
+    "emptyBody": "Roles and work will be published here once there is experience to show. Nothing has been invented for this section."
+  },
+  "services": {
+    "emptyTitle": "Services coming soon",
+    "emptyBody": "What I can help with will be published here in the next phase."
   },
   "sections": {
     "about": {
       "title": "About",
-      "description": "Background, focus and how I work.",
-      "emptyTitle": "Content coming soon",
-      "emptyBody": "This section is ready and will be filled with real content in the next phase."
+      "description": "Background, education and languages."
     },
     "skills": {
       "title": "Skills",
-      "description": "The tools and technologies I work with.",
-      "emptyTitle": "Content coming soon",
-      "emptyBody": "This section is ready and will be filled with real content in the next phase."
+      "description": "The tools and technologies I work with."
     },
     "experience": {
       "title": "Experience",
-      "description": "Roles and work, once there is any to show.",
-      "emptyTitle": "Content coming soon",
-      "emptyBody": "This section is ready and will be filled with real content in the next phase."
+      "description": "Roles and work, once there is any to show."
     },
     "services": {
       "title": "Services",
-      "description": "What I can help with.",
-      "emptyTitle": "Content coming soon",
-      "emptyBody": "This section is ready and will be filled with real content in the next phase."
+      "description": "What I can help with."
     },
     "contact": {
       "title": "Contact",
-      "description": "How to reach me.",
-      "emptyTitle": "Contact details coming soon",
-      "emptyBody": "Contact details will be published once they are confirmed."
+      "description": "Phone, email, LinkedIn and GitHub."
     }
   },
   "footer": {
-    "tagline": "Software Developer",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "linksLabel": "Elsewhere"
   },
   "notFound": {
     "title": "Page not found",

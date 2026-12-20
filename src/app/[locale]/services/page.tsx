@@ -15,5 +15,15 @@ export default async function ServicesPage({ params }: LocaleParams) {
 
   const dict = getDictionary(locale);
 
-  return <SectionPlaceholder eyebrow={dict.nav.services} content={dict.sections.services} />;
+  return (
+    <SectionPlaceholder
+      eyebrow={dict.nav.services}
+      content={{
+        title: dict.sections.services.title,
+        description: dict.sections.services.description,
+        emptyTitle: dict.services.emptyTitle,
+        emptyBody: dict.services.emptyBody,
+      }}
+    />
+  );
 }

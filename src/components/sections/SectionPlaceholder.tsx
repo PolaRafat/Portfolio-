@@ -18,11 +18,12 @@ type SectionPlaceholderProps = {
 
 /**
  * Shared shell for the sections that exist structurally but have no content
- * yet. Each section page renders this until real content is written.
+ * yet. Each section page renders this until real content is written. The top
+ * padding clears the floating navigation.
  */
 export function SectionPlaceholder({ eyebrow, content }: SectionPlaceholderProps) {
   return (
-    <Section>
+    <Section className="pb-20 pt-32 sm:pt-36">
       <Container>
         <Reveal>
           <PageHeader eyebrow={eyebrow} title={content.title} description={content.description} />

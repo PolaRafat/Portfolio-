@@ -2,7 +2,7 @@
 
 Personal portfolio site for **Pola Rafat**, Software Developer. Premium, minimal, dark, bilingual (English / Arabic) with full RTL support.
 
-This repository currently contains **Phase 1: foundation and architecture**. Page content (bio, skills, experience, services, contact details) is intentionally not written yet.
+This repository contains **Phase 1: foundation, home page and content**. The home page follows the layout rhythm of the *Minimal Portfolio for Web Developers* template Pola picked (floating pill navigation, grid-backed hero, bento section grid, tech-stack marquee, closing contact block), rebuilt in his palette. Projects are deliberately absent until he decides where they belong.
 
 ## Stack
 
@@ -104,9 +104,34 @@ Tokens are CSS variables in `src/app/globals.css`, mapped to Tailwind utilities 
 
 Type scale: `display`, `h1`, `h2`, `h3`, `body`, `small`, `eyebrow`. Radii stay small (6–12px), spacing follows Tailwind's scale, and layout width is capped by `max-w-content` (76rem) / `max-w-prose` (38rem).
 
-## Content policy
+## Content
 
-Phase 1 ships no claims about Pola. There are no projects, testimonials, statistics, metrics, invented roles, achievements or contact details. Sections that will hold that content exist as routes with a short, honest empty state, ready to be filled in Phase 2.
+All copy is taken from Pola's CV (final version, 2026-12-20) and lives in `src/i18n/messages/*.json`, translated by hand into Arabic:
+
+- **Profile** — the CV profile, adapted into one hero line and three About paragraphs.
+- **Skills** — the CV's three groups: Front-End, Back-End & Data, Tools.
+- **Education** — B.Sc. Software Engineering, graduated 2026, Faculty of Computers and Artificial Intelligence, Assiut National University, GPA 3.04.
+- **Certifications** — Digital Egypt Pioneers Initiative (DEPI), completed.
+- **Contact** — phone, email, LinkedIn and GitHub, plus Assiut, Egypt.
+- **Languages** — Arabic (native), English.
+
+Nothing on the site goes beyond the CV. There are no projects, testimonials, statistics or metrics. **Experience** and **Services** have no CV content, so they ship as honest empty states.
+
+## Reference and motion
+
+The home page structure follows the free *Minimal Portfolio for Web Developers* template (Figma community, by Renat Usmanov; live preview at `mini-portfolio.framer.website`): fixed floating pill nav, hero over a faint technical grid with a slow spotlight, one large bento panel with stacked smaller ones, a scrolling tech-stack strip, and a closing contact block. The template's colours were not adopted.
+
+Motion, all of it skipped when the visitor prefers reduced motion:
+
+| Where | What |
+| --- | --- |
+| Hero | staggered entrance: eyebrow, headline, line and buttons rise 18px and fade in, 90ms apart |
+| Every section | one-shot scroll reveal (0.55s, 18px) with 60ms stagger across bento cards |
+| Bento cards | lift of 4px on hover with border and background change |
+| Links, buttons, contact rows | arrow nudges up and outwards on hover, mirrored in RTL |
+| Tech stack | two marquees looping in 34s, paused on hover or keyboard focus, faded at both edges |
+| Hero and contact backdrop | spotlight drifts slowly (22s) behind the grid |
+| Mobile menu | fade and slide on open, closes on navigation or Escape |
 
 ## Accessibility
 
@@ -119,6 +144,6 @@ Phase 1 ships no claims about Pola. There are no projects, testimonials, statist
 
 ## Not included yet
 
-- Page content (Phase 2).
-- A projects section — excluded by the brief.
+- A projects section — held until Pola decides whether projects ship in this phase.
+- Experience and services content — the CV has none, so both pages show an honest empty state.
 - Deployment configuration and a public URL.

@@ -7,14 +7,16 @@ type RevealProps = {
   children: ReactNode;
   /** Seconds of delay, used to stagger siblings. */
   delay?: number;
+  /** Distance travelled on the way in, in pixels. */
+  distance?: number;
   className?: string;
 };
 
 /**
- * Subtle entrance animation. Motion is skipped entirely when the visitor asks
- * for reduced motion, so the content is never hidden behind an animation.
+ * Reveals its children once, when they scroll into view. Motion is skipped
+ * entirely when the visitor asks for reduced motion.
  */
-export function Reveal({ children, delay = 0, className }: RevealProps) {
+export function Reveal({ children, delay = 0, distance = 18, className }: RevealProps) {
   const prefersReducedMotion = useReducedMotion();
 
   if (prefersReducedMotion) {
@@ -24,9 +26,10 @@ export function Reveal({ children, delay = 0, className }: RevealProps) {
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 10 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5, delay, ease: [0.16, 1, 0.3, 1] }}
+      initial={{ opacity: 0, y: distance }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.55, delay, ease: [0.16, 1, 0.3, 1] }}
     >
       {children}
     </motion.div>
