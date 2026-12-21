@@ -181,12 +181,59 @@
     "location": "Assiut, Egypt"
   },
   "experience": {
-    "emptyTitle": "No roles listed yet",
-    "emptyBody": "Roles and work will be published here once there is experience to show. Nothing has been invented for this section."
+    "intro": "Training and independent project work, from the DEPI programme through to the applications on this site.",
+    "entries": [
+      {
+        "title": "Independent project work",
+        "meta": "2026 – present",
+        "description": "Building complete web applications end to end: an Arabic-first pharmacy platform with its back office, a multi-role e-commerce marketplace, and an Arabic restaurant menu site with ordering through WhatsApp.",
+        "tags": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Node.js",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "title": "Digital Egypt Pioneers Initiative (DEPI)",
+        "meta": "Training programme — completed",
+        "description": "Completed the Digital Egypt Pioneers Initiative (DEPI) training programme.",
+        "tags": []
+      },
+      {
+        "title": "NDoctor — graduation project",
+        "meta": "2026",
+        "description": "Graduation project for the B.Sc. in Software Engineering, Faculty of Computers and Artificial Intelligence, Assiut National University.",
+        "tags": []
+      }
+    ]
   },
   "services": {
-    "emptyTitle": "Services coming soon",
-    "emptyBody": "What I can help with will be published here in the next phase."
+    "intro": "The work I can take on: the interface, the server and database behind it, and the screens that run a shop.",
+    "items": [
+      {
+        "title": "Front-end development",
+        "description": "React and Next.js interfaces in TypeScript, built from a design and made to hold up at phone widths as well as on a desktop."
+      },
+      {
+        "title": "Bilingual sites with real RTL",
+        "description": "English and Arabic in one site, with the layout mirrored for right-to-left and the copy written for each language rather than machine-translated."
+      },
+      {
+        "title": "Full-stack web applications",
+        "description": "The database and the server behind the screens: Node.js, Express, PostgreSQL and Prisma, with sign-in, roles and the records that go with them."
+      },
+      {
+        "title": "Storefronts and back-office screens",
+        "description": "Product catalogues, carts, checkout and order tracking, plus the admin screens for stock, orders and staff that keep them running."
+      }
+    ],
+    "cta": {
+      "title": "Have something in mind?",
+      "body": "Phone, email, LinkedIn and GitHub are on the contact page.",
+      "button": "Get in touch"
+    }
   },
   "sections": {
     "about": {
@@ -199,7 +246,7 @@
     },
     "experience": {
       "title": "Experience",
-      "description": "Roles and work, once there is any to show."
+      "description": "Training and independent project work."
     },
     "services": {
       "title": "Services",
