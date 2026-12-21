@@ -1,14 +1,17 @@
 'use client';
 
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Download } from 'lucide-react';
 import Image from 'next/image';
-import { ButtonLink } from '@/components/ui/Button';
+import { ButtonLink, buttonStyles } from '@/components/ui/Button';
 import { Container } from '@/components/ui/Container';
 import { GridBackdrop } from '@/components/ui/GridBackdrop';
 import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/get-dictionary';
 import { localeHref } from '@/lib/navigation';
+
+/** The CV is a static file in /public, so it is linked, not routed. */
+const CV_PATH = '/cv/pola-rafat-amir-cv.pdf';
 
 const container = {
   hidden: {},
@@ -67,6 +70,15 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               <ButtonLink variant="secondary" href={localeHref(locale, '/about')}>
                 {dict.home.secondaryCta}
               </ButtonLink>
+              <a
+                href={CV_PATH}
+                target="_blank"
+                rel="noreferrer"
+                className={buttonStyles({ variant: 'secondary' })}
+              >
+                <Download size={16} aria-hidden />
+                {dict.cv.label}
+              </a>
             </motion.div>
           </motion.div>
 

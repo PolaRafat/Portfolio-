@@ -1,5 +1,6 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Download } from 'lucide-react';
 import { notFound } from 'next/navigation';
+import { buttonStyles } from '@/components/ui/Button';
 import { Container } from '@/components/ui/Container';
 import { PageHeader } from '@/components/ui/PageHeader';
 import { Reveal } from '@/components/ui/Reveal';
@@ -62,6 +63,18 @@ export default async function ContactPage({ params }: LocaleParams) {
               <span className="text-small text-foreground">{contact.location}</span>
             </li>
           </ul>
+        </Reveal>
+
+        <Reveal delay={0.12} className="mt-8">
+          <a
+            href="/cv/pola-rafat-amir-cv.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className={buttonStyles({ variant: 'secondary' })}
+          >
+            <Download size={16} aria-hidden />
+            {dict.cv.label}
+          </a>
         </Reveal>
       </Container>
     </Section>
