@@ -181,12 +181,12 @@
     "location": "Assiut, Egypt"
   },
   "experience": {
-    "intro": "Training and independent project work, from the DEPI programme through to the applications on this site.",
+    "intro": "College projects, personal builds and the DEPI training programme.",
     "entries": [
       {
-        "title": "Independent project work",
+        "title": "Personal projects",
         "meta": "2026 – present",
-        "description": "Building complete web applications end to end: an Arabic-first pharmacy platform with its back office, a multi-role e-commerce marketplace, and an Arabic restaurant menu site with ordering through WhatsApp.",
+        "description": "Building and shipping my own web applications: an Arabic-first pharmacy platform with its back office, a multi-role e-commerce marketplace, and an Arabic restaurant menu site with ordering through WhatsApp. All three are live.",
         "tags": [
           "React",
           "Next.js",
@@ -196,15 +196,15 @@
         ]
       },
       {
-        "title": "Digital Egypt Pioneers Initiative (DEPI)",
-        "meta": "Training programme — completed",
-        "description": "Completed the Digital Egypt Pioneers Initiative (DEPI) training programme.",
+        "title": "University projects",
+        "meta": "Graduated 2026",
+        "description": "Projects from the B.Sc. in Software Engineering, Faculty of Computers and Artificial Intelligence, Assiut National University: NDoctor as the graduation project, and a product-review sentiment analysis project.",
         "tags": []
       },
       {
-        "title": "NDoctor — graduation project",
-        "meta": "2026",
-        "description": "Graduation project for the B.Sc. in Software Engineering, Faculty of Computers and Artificial Intelligence, Assiut National University.",
+        "title": "Digital Egypt Pioneers Initiative (DEPI)",
+        "meta": "Training programme — completed",
+        "description": "Completed the Digital Egypt Pioneers Initiative (DEPI) training programme.",
         "tags": []
       }
     ]
@@ -246,7 +246,7 @@
     },
     "experience": {
       "title": "Experience",
-      "description": "Training and independent project work."
+      "description": "College projects, personal builds and training."
     },
     "services": {
       "title": "Services",
